@@ -1,0 +1,13 @@
+{
+    "name": "design/pdftool",
+    "authors": [
+        {
+            "name": "Nitin",
+            "email": "knitin525@gmail.com"
+        }
+    ],
+    "require": {
+        "tecnickcom/tcpdf": "^6.11",
+        "setasign/fpdi": "^2.6"
+    }
+}
